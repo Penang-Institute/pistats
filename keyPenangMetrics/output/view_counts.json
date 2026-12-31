@@ -1,14 +1,14 @@
 {
- "cpi": 4115,
- "labour": 11388,
- "trade": 4195,
- "gdp": 9391,
- "manf": 4790,
- "prop": 6765,
- "health": 4146,
- "grad": 3329,
- "finance": 4443,
- "hhinc": 7365,
- "gender": 2548,
- "pop": 34170
+ "gdp": 9412,
+ "trade": 4213,
+ "cpi": 4132,
+ "labour": 11409,
+ "gender": 2557,
+ "hhinc": 7383,
+ "manf": 4796,
+ "health": 4152,
+ "finance": 4446,
+ "prop": 6784,
+ "grad": 3333,
+ "pop": 34212
 }
